@@ -1,0 +1,674 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+body{
+    background-color: #000;
+    width: 100%;
+    max-width: 100%;
+}
+.banner-wrap{
+    background-image: url(./resources/Netflix-BImg.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh; 
+    position: relative;
+    z-index: 1;
+}
+
+.overlay{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 60%, #000 100%);
+    position: absolute;
+    top: auto;
+    z-index: -1;
+    pointer-events: none;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100vw;
+    height: 120px;
+    padding-left: 150px;
+    padding-right: 150px;
+    margin-bottom: -120px;
+    position: relative;
+    z-index: 1;
+}
+
+.logo{
+    height: 24px;
+    width: 148px;
+    box-sizing: border-box;
+    color: rgb(229, 9, 20);
+}
+
+.logo svg{
+    fill: rgb(229, 9, 20);
+    height: auto;
+    width: auto;
+}
+
+
+.sign-in a{
+    box-sizing: content-box;
+    width: 76.9px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(229, 9, 20);   
+    text-decoration: none;
+    color: white;
+}
+
+header button{
+    background-color: rgb(229, 9, 20);
+    color: white;
+    font-size: 14px;
+    width: 76.9px;
+    height: 32px;
+    font-weight: 500;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 592px;
+    width: 958,4px;
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-bottom:32px;
+    color: rgb(255, 255, 255);
+    position: relative;
+}
+
+.hero .hero-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero h1{
+    width: 432px;
+    height: 80px;
+    margin-bottom: 8px;
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: rgb(225, 225, 225);
+    text-align: center;
+}
+
+.hero p{
+    color: rgb(225, 225, 225);
+    font-size: 16px;
+    font-weight: 400;
+    width: 432px;
+    height: 20px;
+    margin-bottom: 16px;
+    margin-block-end: 16px;
+    text-align: center;
+    text-size-adjust: 100%;
+}
+
+.hero .sign-up{
+    color: rgb(255, 255, 255);
+    font: 16px;
+    font-weight: 400;
+    width: 432px;
+    height: 48px;
+    display: block;
+    line-height: 24px;
+    text-align: center;
+    text-size-adjust: 100%;
+}
+ /* Styling Signing Up button of the hero section */
+#email {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#email input {
+    width: 450px;
+    height: 60px;
+    padding: 0 20px;
+    font-size: 16px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    border: 1px solid #808080;
+}
+
+#email button {
+    height: 60px;
+    padding: 0 25px;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#email button:hover {
+    background-color: #f6121d;
+}
+
+.buttons {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.buttons h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Styling a Curve divider */
+.wave-divider{
+    position: absolute;
+    bottom: -140px;
+    width: 100vw;
+    line-height: 0;
+}
+
+.wave-divider svg{
+    width: 100%;
+    display: block;
+}
+ .blue-glow{
+    border-radius: 35%; 
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 80px;
+    background: radial-gradient(ellipse at top, rgba(0, 80, 255, 0.5) 0%, transparent 70%);
+    z-index: 0;
+ }
+
+ /* Styling main section */
+.main-container{        
+    width: 100%;
+    margin-top: 32px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.info-section {
+  padding: 20px 40px;
+  color: white;
+}
+
+.tv-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.tv-container img {
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.tv-container video {
+    position: absolute;
+    top: 20%;
+    left: 13%;
+    width: 74%;
+    height: 60%;
+    z-index: 1;
+    object-fit: cover;
+}
+
+.cards-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.slide-wrapper {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 20px;
+}
+
+.slide-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  width: 180px;
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 5%;
+  position: relative;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* HOver effect*/
+.card:hover {
+    transform: scale(1.25);
+    z-index: 10;
+}
+
+.card-number {
+  position: absolute;
+  bottom: -20px;
+  left: -10px;
+  font-size: 1200px;
+  font-weight: 900;
+  color: #222;
+  -webkit-text-stroke: 4px white;
+  z-index: 1;
+}
+
+.arrow {
+  background: rgba(0,0,0,0.6);
+  border: none;
+  color: white;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  position: absolute;
+  z-index: 20;
+}
+
+
+div #movie1{
+    background-image: url(./resources/movie1.webp);
+}
+
+div #movie2{
+    background-image: url(./resources/movie2.webp);
+}
+
+div #movie3{
+    background-image: url(./resources/movie3.webp);
+}
+
+div #movie4{
+    background-image: url(./resources/movie4.webp);
+}
+
+div #movie5{
+    background-image: url(./resources/movie5.webp);
+}
+
+div #movie6{
+    background-image: url(./resources/movie6.webp);
+}
+
+div #movie7{
+    background-image: url(./resources/movie7.webp);
+}
+
+div #movie8{
+    background-image: url(./resources/movie8.webp);
+}
+
+div #movie9{
+    background-image: url(./resources/movie9.webp); 
+}
+
+div #movie10{
+    background-image: url(./resources/movie10.webp);
+}
+
+.card-number{
+    font-size: 80px;
+    font-weight: 700;
+    height: 80px;
+    width: 48.96px;
+    color: #010101;
+    position: absolute;
+    overflow: visible;
+    bottom: -10px;
+    left: -20px;
+    -webkit-text-stroke: 2px white;
+    cursor: pointer;
+}
+/* more reasons section */
+.reasons{
+    width: 100%;
+    height: 260x;
+    margin-top: -16px;
+    border-color: #000;
+    color: #fff;
+    margin-top: -16px;
+}
+
+.reasons .heading{
+    height: 30.400px;
+    width: 241.350px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.heading h2{
+    font-size: 24px;
+    font-weight: 500;
+    color: rgb(225, 225, 225);
+}
+
+ .cards-wrap{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.reasons .cards{
+    width: 393.2px;
+    height: 229.6px;
+    padding-top: 24px; 
+    padding-right: 24px; 
+    padding-bottom: 98px;
+    padding-left: 24px;
+    background-color: #1c1b37;
+    border-radius: 5%;
+    overflow: visible;
+    position: relative;
+}
+
+.cards h3{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.cards-prgph{
+    margin-top: 12px;
+}
+
+.cards p{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.cards .svg {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+}
+
+.cards .svg svg {
+    width: 48px;
+    height: 48px;
+    opacity: 0.9;
+    transition: 0.2s ease;
+}
+
+.cards .svg svg:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Frequently Asked Question */
+.faq-item input[type="checkbox"] {
+    display: none;
+}
+
+ .faq {
+    margin-top: 60px;
+    position: relative;
+    z-index: 2;
+}
+
+/* FAQ heading styling */
+.faq h2 {
+    display:flex;
+    margin-top: 16px;
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+}
+
+
+/* Question styling */
+.faq-question {
+    width: 100%;
+    background: #303030;
+    color: white;
+    margin-top: 5px;
+    padding: 20px;
+    font-size: 1.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    background: #454545;
+}
+
+.faq-question span {
+    font-size: 2rem;
+    transition: transform 0.3s ease;
+}
+
+/* Answer (closed by default) */
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    background: #303030;
+    transition: max-height 0.4s ease;
+}
+
+.faq-answer p {
+    padding: 20px;
+    font-size: 1.2rem;
+    color: white;
+}
+
+/* When checkbox is checked=open answer */
+.faq-item input:checked ~ .faq-answer {
+    max-height: 500px;
+}
+
+/* Rotate + into × */
+.faq-item input:checked + .faq-question span {
+    transform: rotate(45deg);
+}
+/* Styling buttons below FAQ */
+
+#email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+#email input {
+    width: 450px;
+    height: 60px;
+    padding: 0 20px;
+    font-size: 16px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    border: 1px solid #808080;
+}
+
+#email button {
+    height: 60px;
+    padding: 0 25px;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#email button:hover {
+    background-color: #f6121d;
+}
+
+
+.buttons {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.buttons h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Footer section */
+footer {
+    width: 100%;
+    max-width: 1200px;      
+    margin: 0 auto;
+    padding: 60px 40px;     
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 20px;
+}
+
+footer a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: underline;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Footer links grid */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 30px 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns like Netflix */
+    gap: 12px;
+}
+
+/* Language selector */
+.language-selector select {
+    background: transparent;
+    border: 1px solid #757575;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+/* Country text */
+.footer-country {
+    margin-top: 20px;
+}
+
+.recaptcha-text {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 20px;
+}
+
+/* Media Queries */
+/* Tablet */
+@media (max-width: 1024px) {
+    header {
+        padding: 20px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    #email input {
+        width: 300px;
+    }
+
+    .cards-wrap {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faq {
+        padding: 70px 50px;
+    }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+    header {
+        padding: 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    #email {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #email input {
+        width: 100%;
+    }
+
+    #email button {
+        width: 100%;
+    }
+
+    .cards-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faq {
+        padding: 40px 20px;
+    }
+
+    .faq h2 {
+        font-size: 28px;
+    }
+}
